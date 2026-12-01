@@ -16,13 +16,15 @@ cofounder and cto at [duino](https://duino.cc).
 
 - [check²](https://github.com/davidkny22/check2). reads a model's judgment of a user's pushback from its hidden states and trains the model to act on it. my submission for apart research's ai x epistemics sprint.
 - [vision](https://github.com/NoahBKivel/HackBU-NoahDavid). a claude code mod that judges whether an agent's actions serve what the user meant and sends the agent a correction when they don't. built with noah kivel in 22 hours at a hackathon.
-- compass. six months on hardware-enforced alignment, with an fpga prototype. on hold, it only served closed labs ([safety is not control](https://www.linkedin.com/pulse/safety-control-david-kogan-z4jde/)).
+- compass (unpublished/unreleased). six months on hardware-enforced alignment, with an fpga prototype. on hold, it only served closed labs ([safety is not control](https://www.linkedin.com/pulse/safety-control-david-kogan-z4jde/)).
 - wisemind. a mental-health companion for neurodivergent users. paused, because guardrails weren't reliable enough for someone in crisis.
 
 ## interpretability
 
 - [dcaf](https://github.com/davidkny22/dcaf-public) and [noosphere](https://davidkny22.github.io/Noosphere). circuit discovery using fine-tuning as a controlled perturbation (not yet empirically validated), and a 3d explorer that shows where a model's embedding space places harmful and harmless concepts.
 - [arrow field embeddings](https://github.com/davidkny22/arrow-field-embeddings). keeps what a 3d projection throws away, encoded as arrow direction and magnitude. final results not yet public.
+- compass (unpublished/unreleased). my six-month hardware-enforced alignment project, with an fpga prototype that enforces a model's safety constraints in hardware the model can't access. for it i isolated a harmfulness direction, separate from the refusal direction, in open-weight models up to 14b.
+- see also [check²](#safety), under safety: a probe on a model's hidden states.
 
 ## efficiency and optimization
 
@@ -31,15 +33,19 @@ frontier ai, radically cheaper to train and run. science shouldn't be this expen
 - [hypertok](https://github.com/davidkny22/hypertok). the fastest tokenization on the web. exact token ids in the browser and node, 6.2-42.9x the fastest incumbent per workload, up to 295x js-tiktoken. benchmark harness ships in the repo.
 - [turboadam](https://github.com/davidkny22/turboadam). drop-in adam replacement. 9.845x smaller optimizer state than adamw, 6.50 bits per parameter. +1.224% on tinystories, -0.094% on wikitext-103, matched 500-step gpt-2 124m runs.
 - upstream. five pull requests merged into nvidia's cutlass ([#3392](https://github.com/NVIDIA/cutlass/pull/3392), [#3410](https://github.com/NVIDIA/cutlass/pull/3410), [#3427](https://github.com/NVIDIA/cutlass/pull/3427)) and transformer engine ([#3265](https://github.com/NVIDIA/TransformerEngine/pull/3265), [#3281](https://github.com/NVIDIA/TransformerEngine/pull/3281)). they came out of weeks of kernel work to train my own architecture in nvfp4 on a dgx spark. the training recipe isn't finished, so it isn't released.
+- inference. open pull requests in flashinfer ([#4146](https://github.com/flashinfer-ai/flashinfer/pull/4146), [#4154](https://github.com/flashinfer-ai/flashinfer/pull/4154)), a kernel library for llm serving. cut duino's spend on claude models by around 30%.
 - [easywheels](https://github.com/davidkny22/easywheels-cli). prebuilt cuda wheels, no 30 to 120 minute source builds. retired when uv's team started building the same thing.
 
 ## agents
 
 - tasteful-design. my 37-skill coding-agent scaffold. it guides agents through research, design, adversarial review and autonomous builds/write-ups. one skill is a 51-rule writing law naming what makes text read as ai slop. private for now.
+- [duino](https://duino.cc). built the initial ai backend for its agentic ide for arduino and diy electronics.
 - [halt](https://github.com/davidkny22/halt). a plugin that checked each tool call an agent made against the user's rules. released, then shut down.
+- see also [vision](#safety), under safety: a monitor that runs inside claude code.
 
 ## thinking
 
+- [safety is not control](https://www.linkedin.com/pulse/safety-control-david-kogan-z4jde/). my essay on why frontier model bans concentrate control and hurt safety research.
 - kantianism: an almost sound moral theory. a philosophy paper (link on request).
 - workers need more. a paper that designs a way to govern corporations (link on request).
 - [navier-stokes](https://github.com/davidkny22/navier-stokes-conditional). an enstrophy-weighted directional fisher information regularity criterion. conditional, not a proof of global regularity. many rounds of ai red teaming, no human expert has checked it.
