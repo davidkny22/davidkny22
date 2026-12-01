@@ -28,11 +28,11 @@ cofounder and cto at [duino](https://duino.cc).
 
 ## efficiency and optimization
 
-frontier ai, radically cheaper to train and run. science shouldn't be this expensive.
+because frontier ai should be radically cheaper to train and run. science shouldn't be this expensive.
 
 - [hypertok](https://github.com/davidkny22/hypertok). the fastest tokenization on the web. exact token ids in the browser and node, 6.2-42.9x the fastest incumbent per workload, up to 295x js-tiktoken. benchmark harness ships in the repo.
 - [turboadam](https://github.com/davidkny22/turboadam). drop-in adam replacement. 9.845x smaller optimizer state than adamw, 6.50 bits per parameter. +1.224% on tinystories, -0.094% on wikitext-103, matched 500-step gpt-2 124m runs.
-- upstream. five pull requests merged into nvidia's cutlass ([#3392](https://github.com/NVIDIA/cutlass/pull/3392), [#3410](https://github.com/NVIDIA/cutlass/pull/3410), [#3427](https://github.com/NVIDIA/cutlass/pull/3427)) and transformer engine ([#3265](https://github.com/NVIDIA/TransformerEngine/pull/3265), [#3281](https://github.com/NVIDIA/TransformerEngine/pull/3281)). they came out of weeks of kernel work to train my own architecture in nvfp4 on a dgx spark. the training recipe isn't finished, so it isn't released.
+- upstream. five pull requests merged into nvidia's cutlass ([#3392](https://github.com/NVIDIA/cutlass/pull/3392), [#3410](https://github.com/NVIDIA/cutlass/pull/3410), [#3427](https://github.com/NVIDIA/cutlass/pull/3427)) and transformer engine ([#3265](https://github.com/NVIDIA/TransformerEngine/pull/3265), [#3281](https://github.com/NVIDIA/TransformerEngine/pull/3281)). they came out of weeks of kernel work to train my own architecture in nvfp4 on a dgx spark (training recipe unfinished).
 - inference. open pull requests in flashinfer ([#4146](https://github.com/flashinfer-ai/flashinfer/pull/4146), [#4154](https://github.com/flashinfer-ai/flashinfer/pull/4154)), a kernel library for llm serving. cut duino's spend on claude models by around 30%.
 - [easywheels](https://github.com/davidkny22/easywheels-cli). prebuilt cuda wheels, no 30 to 120 minute source builds. retired when uv's team started building the same thing.
 
