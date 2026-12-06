@@ -18,6 +18,7 @@ cofounder and cto at [duino](https://duino.cc).
 - [vision](https://github.com/NoahBKivel/HackBU-NoahDavid). a claude code mod that judges whether an agent's actions serve what the user meant and sends the agent a correction when they don't. built with noah kivel in 22 hours at a hackathon.
 - compass (unpublished/unreleased). six months on hardware-enforced alignment, with an fpga prototype. on hold, it only served closed labs ([safety is not control](https://www.linkedin.com/pulse/safety-control-david-kogan-z4jde/)).
 - wisemind. a mental-health companion for neurodivergent users. paused, because guardrails weren't reliable enough for someone in crisis.
+- see also [gent](#agents), under agents: a desktop assistant that corrects coding agents when they drift from what was asked.
 
 ## interpretability
 
@@ -38,6 +39,7 @@ because frontier ai should be radically cheaper to train and run. science should
 
 ## agents
 
+- [gent](https://github.com/davidkny22/gent). a desktop assistant, like clippy, that watches a person's kiro coding agents while the person is away, correcting agents that drift from what was asked and answering their routine questions. built for the kiroween hackathon in under 36 hours. there's a [windows installer](https://github.com/davidkny22/gent/releases/tag/v0.1.0) and a [demo](https://youtu.be/ZbUhFLW1Sm0).
 - tasteful-design. my 37-skill coding-agent scaffold. it guides agents through research, design, adversarial review and autonomous builds/write-ups. one skill is a 51-rule writing law naming what makes text read as ai slop. private for now.
 - [duino](https://duino.cc). built the initial ai backend for its agentic ide for arduino and diy electronics.
 - [halt](https://github.com/davidkny22/halt). a plugin that checked each tool call an agent made against the user's rules. released, then shut down.
