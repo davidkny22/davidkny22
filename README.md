@@ -10,6 +10,8 @@ i like making models safer and more efficient. i don't think the two are in tens
 conceptual builder, not traditional coder. i design, my agents work.  
 cofounder and cto at [duino](https://duino.cc).
 
+want to talk about any of this? [book 20 minutes with me](https://cal.com/davidkogan22/20min).
+
 [safety](#safety) · [interpretability](#interpretability) · [efficiency and optimization](#efficiency-and-optimization) · [agents](#agents) · [thinking](#thinking)
 
 ## safety
