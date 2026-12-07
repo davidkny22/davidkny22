@@ -15,7 +15,7 @@ cofounder and cto at [duino](https://duino.cc).
 ## safety
 
 - [check²](https://github.com/davidkny22/check2). reads a model's judgment of a user's pushback from its hidden states and trains the model to act on it. my submission for apart research's ai x epistemics sprint.
-- [vision](https://github.com/NoahBKivel/HackBU-NoahDavid). a claude code mod with a classifier that judges whether an agent's actions serve what the user meant and sends the agent a correction when they don't. built with noah kivel in 22 hours at a hackathon.
+- [vision](https://github.com/NoahBKivel/HackBU-NoahDavid). a claude code mod with a classifier that judges whether an agent's actions serve what the user meant and sends the agent a correction when they don't. built with [@noahbkivel](https://github.com/NoahBKivel) in 22 hours at a hackathon.
 - compass (unpublished/unreleased). six months on hardware-enforced alignment, with an fpga prototype. on hold, it only served closed labs ([safety is not control](https://www.linkedin.com/pulse/safety-control-david-kogan-z4jde/)).
 - wisemind. a mental-health companion for neurodivergent users. paused, because guardrails weren't reliable enough for someone in crisis.
 - see also [gent](#agents), under agents: a desktop assistant that corrects coding agents when they drift from what was asked.
