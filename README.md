@@ -6,7 +6,7 @@ i'm 22. built my first pc at 11. homebrewed my 3ds for pokemon nuzlockes. hex-ed
 rules are silly. nothing's impossible till physics proves it.  
 technion pre-engineering, left after a missile hit campus. economics and philosophy undergrad at binghamton.  
 taught myself ml from scratch, december 2025.  
-i like making models safer and more efficient. i don't think the two are in tension. it's about how we build, not how fast.  
+i like making models safer and more efficient. i don't think the two are in tension. it's about how we build, not whether we build it.  
 conceptual builder, not traditional coder. i design, my agents work.  
 cofounder and cto at [duino](https://duino.cc).
 
