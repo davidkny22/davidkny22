@@ -50,7 +50,7 @@ because frontier ai should be radically cheaper to train and run. science should
 
 - [safety is not control](https://www.linkedin.com/pulse/safety-control-david-kogan-z4jde/). my essay on why frontier model bans concentrate control and hurt safety research.
 - kantianism: an almost sound moral theory. a philosophy paper (link on request).
-- workers need more. a paper that designs a way to govern corporations (link on request).
+- workers need more. a paper in which i design a way to govern corporations (link on request).
 - [navier-stokes](https://github.com/davidkny22/navier-stokes-conditional). an enstrophy-weighted directional fisher information regularity criterion. conditional, not a proof of global regularity. many rounds of ai red teaming, no human expert has checked it.
 - [entropy-attention](https://github.com/davidkny22/entropy-attention) and [r-attention](https://github.com/davidkny22/r-attention). two attention mechanisms i designed and tested. neither beat standard attention across an 8-task battery. published anyway.
 
