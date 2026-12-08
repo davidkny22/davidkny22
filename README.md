@@ -8,7 +8,8 @@ technion pre-engineering, left after a missile hit campus. economics and philoso
 taught myself ml from scratch, december 2025.  
 i like making models safer and more efficient. i don't think the two are in tension. it's about how we build, not whether we build it.  
 conceptual builder, not traditional coder. i design, my agents work.  
-cofounder and cto at [duino](https://duino.cc).
+cofounder and cto at [duino](https://duino.cc).  
+want to talk about any of this? [book 20 minutes with me](https://cal.com/davidkogan22/20min).
 
 [safety](#safety) · [interpretability](#interpretability) · [efficiency and optimization](#efficiency-and-optimization) · [agents](#agents) · [thinking](#thinking)
 
