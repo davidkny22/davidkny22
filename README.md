@@ -15,7 +15,7 @@ want to talk about any of this? [book 20 minutes with me](https://cal.com/davidk
 
 ## safety
 
-- [check²](https://github.com/davidkny22/check2). reads a model's judgment of a user's pushback from its hidden states and trains the model to act on it. my submission for apart research's ai x epistemics sprint.
+- [check²](https://github.com/davidkny22/check2). reads a model's judgment of a user's pushback from its hidden states and trains the model to act on it. my submission for apart research's ai x epistemics sprint (code private until their infohazard review is done).
 - [vision](https://github.com/NoahBKivel/HackBU-NoahDavid). a claude code mod with a classifier that judges whether an agent's actions serve what the user meant and sends the agent a correction when they don't. built with [@noahbkivel](https://github.com/NoahBKivel) in 22 hours at a hackathon.
 - compass (unpublished/unreleased). six months on hardware-enforced alignment, with an fpga prototype. on hold, it only served closed labs ([safety is not control](https://www.linkedin.com/pulse/safety-control-david-kogan-z4jde/)).
 - wisemind. a mental-health companion for neurodivergent users. paused, because guardrails weren't reliable enough for someone in crisis.
