@@ -20,12 +20,14 @@ want to talk about any of this? [book 20 minutes with me](https://cal.com/davidk
 - compass (unpublished/unreleased). six months on hardware-enforced alignment, with an fpga prototype. on hold, it only served closed labs ([safety is not control](https://www.linkedin.com/pulse/safety-control-david-kogan-z4jde/)).
 - wisemind. a mental-health companion for neurodivergent users. paused, because guardrails weren't reliable enough for someone in crisis.
 - see also [gent](#agents), under agents: a desktop assistant that corrects coding agents when they drift from what was asked.
+- see also [inquisitor](#interpretability), under interpretability: a tool for finding harmfulness in open-weight models.
 
 ## interpretability
 
 - [dcaf](https://github.com/davidkny22/dcaf-public) and [noosphere](https://davidkny22.github.io/Noosphere). circuit discovery using fine-tuning as a controlled perturbation (not yet empirically validated), and a 3d explorer that shows where a model's embedding space places harmful and harmless concepts.
 - [arrow field embeddings](https://github.com/davidkny22/arrow-field-embeddings). keeps what a 3d projection throws away, encoded as arrow direction and magnitude. final results not yet public.
-- compass (unpublished/unreleased). my six-month hardware-enforced alignment project, with an fpga prototype that enforces a model's safety constraints in hardware the model can't access. for it i isolated a harmfulness direction, separate from the refusal direction, in open-weight models up to 14b.
+- [inquisitor](https://github.com/davidkny22/inquisitor). a defensive inversion of [heretic](https://github.com/p-e-w/heretic), an abliteration toolkit. isolates a 'harmfulness' direction in open-weight models, separate from refusal, so researchers can detect when a model is giving a harmful answer. the direction scores above random ones on all five models i tested for this release (up to 8b). built for compass. now open source, and i'm working on it again.
+- compass (unpublished/unreleased). my six-month hardware-enforced alignment project, with an fpga prototype that enforces a model's safety constraints in hardware the model can't access. its harmfulness direction came from an earlier version of inquisitor, run on models up to 14b.
 - see also [check²](#safety), under safety: a probe on a model's hidden states.
 
 ## efficiency and optimization
