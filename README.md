@@ -20,7 +20,7 @@ want to talk about any of this? [book 20 minutes with me](https://cal.com/davidk
 - compass (unpublished/unreleased). six months on hardware-enforced alignment, with an fpga prototype. on hold, it only served closed labs ([safety is not control](https://www.linkedin.com/pulse/safety-control-david-kogan-z4jde/)).
 - wisemind. a mental-health companion for neurodivergent users. paused, because guardrails weren't reliable enough for someone in crisis.
 - see also [gent](#agents), under agents: a desktop assistant that corrects coding agents when they drift from what was asked.
-- see also [hournull](#agents), under agents: a read-only log server for ai agents, and a benchmark that grades how accurately and how fast they answer questions about a security incident, and how often they fall for a small subset of prompt injections.
+- see also [hournull](#agents), under agents: a read-only log server for ai agents, and a benchmark that grades whether they correctly answer questions about a security incident, how fast they answer, and how often they fall for a small subset of prompt injections.
 - see also [inquisitor](#interpretability), under interpretability: a tool for finding harmfulness in open-weight models.
 
 ## interpretability
